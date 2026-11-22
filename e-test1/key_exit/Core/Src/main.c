@@ -153,9 +153,17 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 		{
 			HAL_Delay(20) ;
 			
-			HAL_GPIO_TogglePin(GPIOC , GPIO_PIN_13) ;
+			if(HAL_GPIO_ReadPin(GPIOA , GPIO_PIN_10) == GPIO_PIN_RESET)
+			{
+				HAL_GPIO_TogglePin(GPIOC , GPIO_PIN_13) ;
+			
+				
+			
+			
+			}
 			
 			__HAL_GPIO_EXTI_CLEAR_IT(GPIO_Pin);
+			
 			
 		}	
 		break ;

@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"doubao1\startup_stm32f103xb.o"
+"doubao1\main.o"
+"doubao1\gpio.o"
+"doubao1\tim.o"
+"doubao1\stm32f1xx_it.o"
+"doubao1\stm32f1xx_hal_msp.o"
+"doubao1\stm32f1xx_hal_gpio_ex.o"
+"doubao1\stm32f1xx_hal_tim.o"
+"doubao1\stm32f1xx_hal_tim_ex.o"
+"doubao1\stm32f1xx_hal.o"
+"doubao1\stm32f1xx_hal_rcc.o"
+"doubao1\stm32f1xx_hal_rcc_ex.o"
+"doubao1\stm32f1xx_hal_gpio.o"
+"doubao1\stm32f1xx_hal_dma.o"
+"doubao1\stm32f1xx_hal_cortex.o"
+"doubao1\stm32f1xx_hal_pwr.o"
+"doubao1\stm32f1xx_hal_flash.o"
+"doubao1\stm32f1xx_hal_flash_ex.o"
+"doubao1\stm32f1xx_hal_exti.o"
+"doubao1\system_stm32f1xx.o"
+--strict --scatter "doubao1\doubao1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "doubao1.map" -o doubao1\doubao1.axf

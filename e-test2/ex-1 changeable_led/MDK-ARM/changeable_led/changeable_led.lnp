@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"changeable_led\startup_stm32f103xb.o"
+"changeable_led\main.o"
+"changeable_led\gpio.o"
+"changeable_led\tim.o"
+"changeable_led\stm32f1xx_it.o"
+"changeable_led\stm32f1xx_hal_msp.o"
+"changeable_led\stm32f1xx_hal_gpio_ex.o"
+"changeable_led\stm32f1xx_hal_tim.o"
+"changeable_led\stm32f1xx_hal_tim_ex.o"
+"changeable_led\stm32f1xx_hal.o"
+"changeable_led\stm32f1xx_hal_rcc.o"
+"changeable_led\stm32f1xx_hal_rcc_ex.o"
+"changeable_led\stm32f1xx_hal_gpio.o"
+"changeable_led\stm32f1xx_hal_dma.o"
+"changeable_led\stm32f1xx_hal_cortex.o"
+"changeable_led\stm32f1xx_hal_pwr.o"
+"changeable_led\stm32f1xx_hal_flash.o"
+"changeable_led\stm32f1xx_hal_flash_ex.o"
+"changeable_led\stm32f1xx_hal_exti.o"
+"changeable_led\system_stm32f1xx.o"
+--strict --scatter "changeable_led\changeable_led.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "changeable_led.map" -o changeable_led\changeable_led.axf

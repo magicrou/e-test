@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"sg90_180\startup_stm32f103xb.o"
+"sg90_180\main.o"
+"sg90_180\gpio.o"
+"sg90_180\tim.o"
+"sg90_180\stm32f1xx_it.o"
+"sg90_180\stm32f1xx_hal_msp.o"
+"sg90_180\stm32f1xx_hal_gpio_ex.o"
+"sg90_180\stm32f1xx_hal_tim.o"
+"sg90_180\stm32f1xx_hal_tim_ex.o"
+"sg90_180\stm32f1xx_hal.o"
+"sg90_180\stm32f1xx_hal_rcc.o"
+"sg90_180\stm32f1xx_hal_rcc_ex.o"
+"sg90_180\stm32f1xx_hal_gpio.o"
+"sg90_180\stm32f1xx_hal_dma.o"
+"sg90_180\stm32f1xx_hal_cortex.o"
+"sg90_180\stm32f1xx_hal_pwr.o"
+"sg90_180\stm32f1xx_hal_flash.o"
+"sg90_180\stm32f1xx_hal_flash_ex.o"
+"sg90_180\stm32f1xx_hal_exti.o"
+"sg90_180\system_stm32f1xx.o"
+--strict --scatter "sg90_180\sg90_180.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "sg90_180.map" -o sg90_180\sg90_180.axf

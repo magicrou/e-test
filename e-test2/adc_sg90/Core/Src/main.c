@@ -100,7 +100,7 @@ int main(void)
   MX_ADC1_Init();
   MX_TIM3_Init();
   /* USER CODE BEGIN 2 */
-  HAL_TIM_PWM_Start(&htim3, TIM_CHANNEL_1); // Æô¶¯ TIM3 Í¨µÀ 1 PWM
+  HAL_TIM_PWM_Start(&htim3, TIM_CHANNEL_1); // ï¿½ï¿½ï¿½ï¿½ TIM3 Í¨ï¿½ï¿½ 1 PWM
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -111,7 +111,7 @@ int main(void)
     HAL_ADC_PollForConversion(&hadc1 , HAL_MAX_DELAY);
     value = HAL_ADC_GetValue(&hadc1);
 		value_degree(value) ;
-		/* USER CODE END WHILE */
+    /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
   }
